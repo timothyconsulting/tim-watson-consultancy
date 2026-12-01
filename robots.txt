@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://timwatsonconsulting.com.au/sitemap.xml
